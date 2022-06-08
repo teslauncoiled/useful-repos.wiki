@@ -30,6 +30,11 @@ https://pyneng.readthedocs.io/ru/latest/
 
 https://github.com/bchao1/bullet
 
+GOlang:
+
+https://github.com/ChaosHour/go-speed
+
+
 BGP:
 
 https://elegantnetwork.github.io/posts/BGP-commercial-stacks/
